@@ -1,0 +1,64 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* Homework: Border-box --> https://www.w3schools.com/css/css3_box-sizing.asp */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff;
+    height:100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    trasition:background-color 0.4s ease;
+}
+
+/* Homework : Transition CSS property : https://www.w3schools.com/cssref/css3_pr_transition-property.php */
+
+.container{
+    background-color: #fff;
+    padding:40px;
+    border-radius:15px;
+    text-align: center;
+    
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:15px;
+    color:#333;
+}
+
+p{
+    margin-bottom:20px;
+    color:#666;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#444;
+}
+
+
+button{
+    background-color: #333;
+    color:white;
+
+    border:none;
+    padding:12px 25px;
+
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.4s
+}
+
+button:hover{
+    background-color: #555;
+    transform:scale(1.05);
+}

@@ -1,0 +1,51 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "b2qP3dfo1QrSmTF71VID3",
+      "type": "text",
+      "x": 226.28242343384602,
+      "y": 46.60733536428927,
+      "width": 582.9531249999999,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b0L",
+      "roundness": null,
+      "seed": 1760081598,
+      "version": 63,
+      "versionNonce": 1341055230,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1795195866407,
+      "link": null,
+      "locked": false,
+      "text": "https://www.geeksforgeeks.org/html/html-cheat-sheet/",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "https://www.geeksforgeeks.org/html/html-cheat-sheet/",
+      "autoResize": false,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
