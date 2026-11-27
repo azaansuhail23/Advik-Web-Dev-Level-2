@@ -17,7 +17,7 @@ const info = {
     }
 };
 
-//^ this keyword refers to the object(info) that is executing the function (this.name);
+//Note: "this" keyword refers to the object(info) that is executing the function (this.name);
 
 
 info.address();

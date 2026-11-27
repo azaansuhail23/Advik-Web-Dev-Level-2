@@ -6,7 +6,7 @@
 add(3,4); */
 
 
-//Arrow function / Fat Arrow arrow function
+//Learn --> Arrow function / Fat Arrow arrow function
 
 const add=(a,b)=>{
     console.log(a+b);

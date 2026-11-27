@@ -1,4 +1,4 @@
-// * Variable are like containers which stores values & values can be your name, your age, your list of hobbies or anything
+//Learn: Variable are like containers which stores values & values can be your name, your age, your list of hobbies or anything
 //~ Memory containers
 
 /* Rules for Naming Variables (Identifiers) in JavaScript:
