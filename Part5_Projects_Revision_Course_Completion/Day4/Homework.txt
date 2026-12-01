@@ -1,0 +1,4 @@
+1. Revise whole javascript with codes 
+2. Progress bar --> Complete any two 
+3. Prepare for every question for the next showcase
+4. Portfolio Improvement --> Use React, tailwindcss --> For project

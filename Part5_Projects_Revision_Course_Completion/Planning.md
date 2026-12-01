@@ -4,7 +4,7 @@ Day2 - Revise CSS whole + Mini Project 2 + Progress Bar ✅
 
 Day3 - Revise JavaScript + Mini Project3 -> Rock Paper Scissor Game + Progress Bar3 ✅
 
-Day4 - Show Case --> MiniProject1 [](https://)+Revise JavaScript +Major Project + Progress Bar
+Day4 - Show Case --> MiniProject1 +Revise JavaScript +Major Project❌ + Progress Bar ✅
 
 Day5 - Show Case -> Mini Project 2+ Whole Revision -->  React +  + Progress Bar
 
