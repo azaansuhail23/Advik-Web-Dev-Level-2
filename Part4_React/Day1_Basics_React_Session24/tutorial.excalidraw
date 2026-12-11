@@ -724,7 +724,7 @@
       "type": "text",
       "x": -182.6658797367619,
       "y": -841.8495872651004,
-      "width": 1050.8992919921875,
+      "width": 1092.7991943359375,
       "height": 50,
       "angle": 0,
       "strokeColor": "#e03131",
@@ -739,20 +739,20 @@
       "index": "aC",
       "roundness": null,
       "seed": 89269273,
-      "version": 181,
-      "versionNonce": 8255607,
+      "version": 195,
+      "versionNonce": 1649659742,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1790093894351,
+      "updated": 1796405292433,
       "link": null,
       "locked": false,
-      "text": "Dom is a tree like strucute \n- Evertime whever we are loading or searching anything on the website the will create DOM again and again.",
+      "text": "Dom is a tree like strucute \n- Evertime whever we are loading or searching anything on the website browser will create DOM again and again.",
       "fontSize": 20,
       "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
-      "originalText": "Dom is a tree like strucute \n- Evertime whever we are loading or searching anything on the website the will create DOM again and again.",
+      "originalText": "Dom is a tree like strucute \n- Evertime whever we are loading or searching anything on the website browser will create DOM again and again.",
       "autoResize": true,
       "lineHeight": 1.25
     },
@@ -2720,20 +2720,20 @@
       "index": "aZ",
       "roundness": null,
       "seed": 1076517497,
-      "version": 201,
-      "versionNonce": 338065047,
+      "version": 202,
+      "versionNonce": 1694845790,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1790094420123,
+      "updated": 1796405278930,
       "link": null,
       "locked": false,
-      "text": "- Recounciliation means comparing the new DOM with previous DOM tree and \ncreating the DOM accordingly ( means adding or deleting few nodesk)",
+      "text": "- Recounciliation means comparing the new DOM with previous DOM tree and \ncreating the DOM accordingly ( means adding or deleting few nodes)",
       "fontSize": 20,
       "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
-      "originalText": "- Recounciliation means comparing the new DOM with previous DOM tree and \ncreating the DOM accordingly ( means adding or deleting few nodesk)",
+      "originalText": "- Recounciliation means comparing the new DOM with previous DOM tree and \ncreating the DOM accordingly ( means adding or deleting few nodes)",
       "autoResize": true,
       "lineHeight": 1.25
     },
@@ -2994,11 +2994,11 @@
         "type": 3
       },
       "seed": 25044697,
-      "version": 73,
-      "versionNonce": 1551278007,
+      "version": 75,
+      "versionNonce": 388268994,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1790095053068,
+      "updated": 1796405316858,
       "link": null,
       "locked": false
     },
@@ -3044,7 +3044,7 @@
       "type": "text",
       "x": 232.61419214880186,
       "y": 535.3805669640874,
-      "width": 79.37994384765625,
+      "width": 66.65995788574219,
       "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -3059,20 +3059,20 @@
       "index": "aj",
       "roundness": null,
       "seed": 716357655,
-      "version": 9,
-      "versionNonce": 24115479,
+      "version": 20,
+      "versionNonce": 885243842,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1790095073712,
+      "updated": 1796405325652,
       "link": null,
       "locked": false,
-      "text": "Footer8",
+      "text": "Footer",
       "fontSize": 20,
       "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
-      "originalText": "Footer8",
+      "originalText": "Footer",
       "autoResize": true,
       "lineHeight": 1.25
     },
@@ -5769,7 +5769,7 @@
       "version": 3,
       "versionNonce": 1813184024,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936399061,
       "link": null,
       "locked": false,
@@ -5785,10 +5785,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "S7KFyAofSNvJvaCdCmvy4",
@@ -5813,7 +5810,7 @@
       "version": 3,
       "versionNonce": 1647940888,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936399219,
       "link": null,
       "locked": false,
@@ -5829,10 +5826,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "h5FcB9-wBs9l4FkWm806x",
@@ -5857,7 +5851,7 @@
       "version": 3,
       "versionNonce": 1966312472,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936399398,
       "link": null,
       "locked": false,
@@ -5873,10 +5867,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "DtVpHtsV2dP6z_uOyjgT-",
@@ -5901,7 +5892,7 @@
       "version": 5,
       "versionNonce": 1889332584,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936399594,
       "link": null,
       "locked": false,
@@ -5921,10 +5912,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1.323220949095088,
-        -0.3307976659737051
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "1KWadeKDDZarkkbbxCoo7",
@@ -5949,7 +5937,7 @@
       "version": 6,
       "versionNonce": 517180520,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936399752,
       "link": null,
       "locked": false,
@@ -5973,10 +5961,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        3.3079615171383807,
-        -1.653980758569105
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "-4_5HkSNOy752VeI3zuEi",
@@ -6001,7 +5986,7 @@
       "version": 6,
       "versionNonce": 1543949160,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936399927,
       "link": null,
       "locked": false,
@@ -6025,10 +6010,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1.9847708532430488,
-        -2.3155609479169925
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "m0-iWPG0JBOeM05BtMZV-",
@@ -6053,7 +6035,7 @@
       "version": 3,
       "versionNonce": 179479656,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936400116,
       "link": null,
       "locked": false,
@@ -6069,10 +6051,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "w9pD6xAdonGo54Jzz6_9i",
@@ -6097,7 +6076,7 @@
       "version": 3,
       "versionNonce": 912334184,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936403690,
       "link": null,
       "locked": false,
@@ -6113,10 +6092,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "TuMkazffX8qzZvEgo2el5",
@@ -6141,7 +6117,7 @@
       "version": 6,
       "versionNonce": 1994162456,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936403881,
       "link": null,
       "locked": false,
@@ -6169,10 +6145,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0,
-        8.269873507646253
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "chGyIFD48dqmzRLvOTXe6",
@@ -6197,7 +6170,7 @@
       "version": 5,
       "versionNonce": 321144936,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936404059,
       "link": null,
       "locked": false,
@@ -6217,10 +6190,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0,
-        1.653965615969355
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "nVm7ZWQ1hCHXCe0hotvAD",
@@ -6245,7 +6215,7 @@
       "version": 5,
       "versionNonce": 1749747224,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936404219,
       "link": null,
       "locked": false,
@@ -6265,10 +6235,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        3.9695417064860976,
-        0.9923854266214676
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "rDabN3aRvvSo1TQDt0B9U",
@@ -6293,7 +6260,7 @@
       "version": 6,
       "versionNonce": 422328088,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936404619,
       "link": null,
       "locked": false,
@@ -6317,10 +6284,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        3.3079615171383807,
-        2.97717142246438
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "OHhteDbD9Pccm3PCzoMDn",
@@ -6345,7 +6309,7 @@
       "version": 6,
       "versionNonce": 766374504,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936404795,
       "link": null,
       "locked": false,
@@ -6373,10 +6337,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        9.9238542662153,
-        24.14804033359087
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "JhL6Tml5TQ10HQVpBC2Oc",
@@ -6401,7 +6362,7 @@
       "version": 6,
       "versionNonce": 1113455640,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936404972,
       "link": null,
       "locked": false,
@@ -6429,10 +6390,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4.631121895833871,
-        7.608278175698388
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "oFQeQMA21OGcmHqrU2_7T",
@@ -6457,7 +6415,7 @@
       "version": 6,
       "versionNonce": 983919896,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936405166,
       "link": null,
       "locked": false,
@@ -6481,10 +6439,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        5.954312559729203,
-        3.63873646921229
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "yH_xsEz0pzrfPfKbQBlS2",
@@ -6509,7 +6464,7 @@
       "version": 6,
       "versionNonce": 2133204072,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936405339,
       "link": null,
       "locked": false,
@@ -6537,10 +6492,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        5.954312559729203,
-        8.931468839593663
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "b0c8vdWzC2blM52q_esfl",
@@ -6565,7 +6517,7 @@
       "version": 5,
       "versionNonce": 1223324184,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936405712,
       "link": null,
       "locked": false,
@@ -6585,10 +6537,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.6615801893477737,
-        4.300346943759905
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "hW92j_b1ax5N1nTVO67jJ",
@@ -6613,7 +6562,7 @@
       "version": 8,
       "versionNonce": 196164200,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936405885,
       "link": null,
       "locked": false,
@@ -6649,10 +6598,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        8.600663602320026,
-        13.56259073542742
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "dYnwrKvYTEazE9GncedW9",
@@ -6677,7 +6623,7 @@
       "version": 3,
       "versionNonce": 1587508072,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936406239,
       "link": null,
       "locked": false,
@@ -6693,10 +6639,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "vJzFtx4ZC3VuVk6_7LNmJ",
@@ -6721,7 +6664,7 @@
       "version": 3,
       "versionNonce": 1965837416,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936406431,
       "link": null,
       "locked": false,
@@ -6737,10 +6680,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "O5sLE8o4HjOcT2kgUAcri",
@@ -6765,7 +6705,7 @@
       "version": 7,
       "versionNonce": 1236746008,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936406622,
       "link": null,
       "locked": false,
@@ -6793,10 +6733,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1.9847708532431056,
-        -3.63873646921229
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "2uo7TJwnoIvxJDCozZ0P_",
@@ -6821,7 +6758,7 @@
       "version": 7,
       "versionNonce": 1303502184,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936406858,
       "link": null,
       "locked": false,
@@ -6849,10 +6786,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0,
-        -4.9619271331077925
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "1rVwavmRddCLErw9Fpr1v",
@@ -6877,7 +6811,7 @@
       "version": 5,
       "versionNonce": 1933830504,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936407071,
       "link": null,
       "locked": false,
@@ -6901,10 +6835,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -4.631152181033656,
-        -14.224201209975035
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "4TAMbdMj2za9Yi_GSDkZp",
@@ -6929,7 +6860,7 @@
       "version": 10,
       "versionNonce": 2143948568,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936407283,
       "link": null,
       "locked": false,
@@ -6973,10 +6904,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -14.555006447249013,
-        -26.794406518781443
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "sNXeMJS2XIAmvRWyjkPyl",
@@ -7001,7 +6929,7 @@
       "version": 6,
       "versionNonce": 321232920,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936407457,
       "link": null,
       "locked": false,
@@ -7025,10 +6953,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -4.631121895833871,
-        -6.285117797003068
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "CNqfXUgjsd2hgvA6moMo-",
@@ -7053,7 +6978,7 @@
       "version": 5,
       "versionNonce": 227547496,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936407664,
       "link": null,
       "locked": false,
@@ -7073,10 +6998,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0,
-        -1.653965615969355
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "pXC3XrcfhUaMqlah3kaHa",
@@ -7101,7 +7023,7 @@
       "version": 5,
       "versionNonce": 2074690840,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936407887,
       "link": null,
       "locked": false,
@@ -7121,10 +7043,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.6615801893477737,
-        -0.3308052372738075
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "20zbMXeZNHXjiQfd7XnQb",
@@ -7149,7 +7068,7 @@
       "version": 3,
       "versionNonce": 1451310104,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936408079,
       "link": null,
       "locked": false,
@@ -7165,10 +7084,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "NyLWABWu_uRSCvxop5KLT",
@@ -7193,7 +7109,7 @@
       "version": 6,
       "versionNonce": 281062680,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936408259,
       "link": null,
       "locked": false,
@@ -7217,10 +7133,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1.9847708532430488,
-        -0.3307749520740799
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Kkx1uAiRaTW-JttmLwOZ4",
@@ -7245,7 +7158,7 @@
       "version": 7,
       "versionNonce": 1614380568,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936408465,
       "link": null,
       "locked": false,
@@ -7277,10 +7190,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        11.908625119458407,
-        4.961942275707543
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "eiW5proNWfzrbfV9yR1ox",
@@ -7305,7 +7215,7 @@
       "version": 7,
       "versionNonce": 1963962136,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936408626,
       "link": null,
       "locked": false,
@@ -7337,10 +7247,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        14.554976162049172,
-        11.57785016738444
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "ATVn3-qt-euq579ykUG8d",
@@ -7365,7 +7272,7 @@
       "version": 8,
       "versionNonce": 1816030568,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936408819,
       "link": null,
       "locked": false,
@@ -7401,10 +7308,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        11.247075215310474,
-        7.608278175698388
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "WsAutV4Td2Oha4RnCBqMQ",
@@ -7429,7 +7333,7 @@
       "version": 7,
       "versionNonce": 711872024,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936408964,
       "link": null,
       "locked": false,
@@ -7457,10 +7361,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        5.292702085181645,
-        0.992400569221445
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "ucOHx10j8lJ8grYyxKzOi",
@@ -7485,7 +7386,7 @@
       "version": 8,
       "versionNonce": 108699240,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936409171,
       "link": null,
       "locked": false,
@@ -7521,10 +7422,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        15.21655635139689,
-        2.97715627986463
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "8v0piuREyEvl3H8RiHyqu",
@@ -7549,7 +7447,7 @@
       "version": 5,
       "versionNonce": 1045958680,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936409331,
       "link": null,
       "locked": false,
@@ -7569,10 +7467,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2.646381327790664,
-        -0.33079009467383
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "sI9uQj9qinp9UYmA5PaJo",
@@ -7597,7 +7492,7 @@
       "version": 10,
       "versionNonce": 2082970392,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936409602,
       "link": null,
       "locked": false,
@@ -7637,10 +7532,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        3.3079312319385963,
-        -6.94668284375075
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "mWJV599Ryq7qRzeblj0NL",
@@ -7665,7 +7557,7 @@
       "version": 7,
       "versionNonce": 1737206808,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936409780,
       "link": null,
       "locked": false,
@@ -7697,10 +7589,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1.9847708532430488,
-        -13.562605878027625
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "dmdbMhlHqD-K8BZJCaKdC",
@@ -7725,7 +7614,7 @@
       "version": 14,
       "versionNonce": 1459673448,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936410260,
       "link": null,
       "locked": false,
@@ -7785,10 +7674,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -4.63109161063403,
-        -29.440772703972016
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "jrzIIib11YBlpro0-w8kd",
@@ -7813,7 +7699,7 @@
       "version": 3,
       "versionNonce": 805270120,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936410386,
       "link": null,
       "locked": false,
@@ -7829,10 +7715,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "MCu_vdbOJrnUO7S5lXAfD",
@@ -7857,7 +7740,7 @@
       "version": 5,
       "versionNonce": 816086040,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936410564,
       "link": null,
       "locked": false,
@@ -7877,10 +7760,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -0.661610474547615,
-        -0.3307900946740574
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "2tad1MoYaca8Z6DhUMfTH",
@@ -7905,7 +7785,7 @@
       "version": 3,
       "versionNonce": 85185304,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936410789,
       "link": null,
       "locked": false,
@@ -7921,10 +7801,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "DcFcu6CKofkIuIxYlklOY",
@@ -7949,7 +7826,7 @@
       "version": 3,
       "versionNonce": 705595928,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936411044,
       "link": null,
       "locked": false,
@@ -7965,10 +7842,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "rGNyk_0F26-VOH0PZXByt",
@@ -7993,7 +7867,7 @@
       "version": 10,
       "versionNonce": 705238376,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794936411509,
       "link": null,
       "locked": false,
@@ -8037,10 +7911,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -9.923854266215358,
-        -6.946690415050853
-      ]
+      "lastCommittedPoint": null
     }
   ],
   "appState": {

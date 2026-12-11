@@ -6,7 +6,7 @@ Day3 - Revise JavaScript + Mini Project3 -> Rock Paper Scissor Game + Progress B
 
 Day4 - Show Case --> MiniProject1 +Revise JavaScript +Major Project❌ + Progress Bar ✅
 
-Day5 - Show Case -> Mini Project 2+ Whole Revision -->  React +  + Progress Bar
+Day5 - Show Case -> Mini Project 2 + Whole Revision -->  React +  + Progress Bar ✅
 
 Day6 - Show Case --> Mini Project3+ Major Project + Progress
 

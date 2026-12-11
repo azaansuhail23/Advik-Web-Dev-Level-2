@@ -19,14 +19,14 @@ function App(){
 export default App;
 
 /* 
-0 --Click - 1 
-1 -- Click --2
-2 -- Click --3
+0 --Click  -- 1 
+1 -- Click -- 2
+2 -- Click -- 3
  */
 
 // Learn : The problem is the count value is not changing on the screen (UI) but the value of count is changing in the console.
 
-// Note: You need hooks that will take care in the change in the UI/update the screen. *
+// Note: You need hooks that will take care in the change in the UI/update of the screen. *
 
 
 import { useState } from "react";
