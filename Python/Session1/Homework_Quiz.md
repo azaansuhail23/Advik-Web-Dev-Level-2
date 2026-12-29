@@ -15,7 +15,7 @@ answers. Try the quiz before checking the answer key.
 
 ### 1. What is the primary purpose of a programming language?
 
-A. To communicate instructions to a computer
+A. To communicate instructions to a computer ✅
 B. To increase computer hardware size
 C. To replace the operating system
 D. To manufacture computer components
@@ -24,14 +24,14 @@ D. To manufacture computer components
 
 A. Python
 B. JavaScript
-C. Machine code
+C. Machine code ✅
 D. HTML
 
 ### 3. In the standard CPython implementation, what is bytecode?
 
 A. A human-readable programming language
 B. An intermediate instruction format executed by the Python virtual
-machine
+machine ✅
 C. A physical component of the CPU
 D. A collection of HTML elements
 
@@ -39,7 +39,7 @@ D. A collection of HTML elements
 
 A. James Gosling
 B. Dennis Ritchie
-C. Guido van Rossum
+C. Guido van Rossum ✅
 D. Brendan Eich
 
 ### 5. Which of the following is NOT a standard feature of Python?
@@ -47,7 +47,7 @@ D. Brendan Eich
 A. Easy-to-read syntax
 B. Dynamically typed language
 C. Cross-platform support
-D. Mandatory manual memory management
+D. Mandatory manual memory management ✅
 
 ### 6. What will be the output of this Python code?
 
@@ -56,7 +56,7 @@ print('Hello', 'Python', 'World')
 ```
 
 A. `HelloPythonWorld`
-B. `Hello Python World`
+B. `Hello Python World` ✅
 C. `Hello, Python, World`
 D. Each word will appear on a separate line
 
@@ -67,7 +67,7 @@ print('Python', 'Java', 'C++', sep='-')
 ```
 
 A. `Python Java C++`
-B. `Python-Java-C++`
+B. `Python-Java-C++` ✅
 C. `Python-Java-C++-`
 D. `PythonJavaC++`
 
@@ -78,16 +78,16 @@ print('Age:', 25, 'Years')
 ```
 
 A. `Age:25Years`
-B. `Age: 25 Years`
+B. `Age: 25 Years` ✅
 C. `Age:, 25, Years`
 D. `Age: 25` and `Years` on separate lines
 
 ### 9. Which of the following are genuine features or common characteristics of Python? **Select all correct answers.**
 
-A. High-level programming language
-B. Dynamically typed language
+A. High-level programming language ✅
+B. Dynamically typed language ✅
 C. Requires every variable to have a declared type
-D. Supports object-oriented programming
+D. Supports object-oriented programming ✅
 
 ### 10. True or False
 
@@ -95,6 +95,6 @@ In Python, the comma used between arguments in a `print()` function call
 is automatically displayed in the output.
 
 - True
-- False
+- False ✅
 
 ---
